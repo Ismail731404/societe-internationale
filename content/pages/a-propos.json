@@ -1,0 +1,39 @@
+{
+  "meta": { "title": "À propos – Société Internationale de Droit" },
+  "hero": {
+    "title": "À propos de la SID",
+    "subtitle": "Société Internationale de Droit – Pour la paix et le bien être."
+  },
+  "mission": {
+    "badge": "Notre mission",
+    "title": "Société Internationale de Droit",
+    "paragraphs": [
+      "Pour atteindre ses objectifs associatifs d'intérêt juridique, la société de droit SID s'est choisie pour devise « Liberté – Egalité – Légalité » et promeut dans le cadre de son fonctionnement interne les valeurs : humilité, respect, honnêteté, intégrité, fiabilité.",
+      "La Société Internationale de Droit œuvre pour la promotion du droit et de la justice dans le monde francophone, avec un accent particulier sur le droit des affaires africain (OHADA) et le droit international."
+    ]
+  },
+  "devise": {
+    "text": "« Liberté – Egalité – Légalité »",
+    "subtitle": "Le droit au cœur du droit."
+  },
+  "values": {
+    "badge": "Ce qui nous guide",
+    "title": "Nos valeurs",
+    "items": [
+      { "label": "Humilité", "desc": "Agir avec modestie et ouverture d'esprit." },
+      { "label": "Respect", "desc": "Honorer la dignité de chaque personne." },
+      { "label": "Honnêteté", "desc": "Agir avec transparence et sincérité." },
+      { "label": "Intégrité", "desc": "Respecter nos engagements et nos principes." },
+      { "label": "Fiabilité", "desc": "Être une référence sur qui l'on peut compter." }
+    ]
+  },
+  "subpages": {
+    "title": "En savoir plus",
+    "items": [
+      { "label": "Qui sommes-nous", "href": "/qui-sommes-nous", "desc": "Découvrez l'histoire et la vision de la Société Internationale de Droit." },
+      { "label": "Soutenir la SID", "href": "/soutenir", "desc": "Contribuez à la promotion du droit et de la justice." },
+      { "label": "Devenir membre", "href": "/devenir-membre", "desc": "Rejoignez notre réseau de professionnels du droit." },
+      { "label": "Notre équipe", "href": "/equipe", "desc": "Rencontrez les personnes qui font vivre la SID." }
+    ]
+  }
+}

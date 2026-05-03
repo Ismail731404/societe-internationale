@@ -1,0 +1,25 @@
+{
+  "meta": { "title": "Droit constitutionnel – Blog SID" },
+  "hero": {
+    "breadcrumb": "Blog / Catégorie",
+    "title": "Droit constitutionnel",
+    "subtitle": "Organisation du pouvoir, droits fondamentaux et constitutionnalisme dans l'espace africain et francophone."
+  },
+  "articles": [
+    {
+      "titre": "Les réformes constitutionnelles en Afrique francophone : entre stabilité et renouveau",
+      "date": "Mai 2024",
+      "extrait": "L'Afrique francophone a connu ces dernières années une vague de réformes constitutionnelles aux motivations diverses. Cet article analyse les tendances et enjeux de ces transformations dans le contexte de l'État de droit."
+    },
+    {
+      "titre": "Droits fondamentaux et ordre juridique OHADA : quelle articulation ?",
+      "date": "Décembre 2023",
+      "extrait": "L'ordre juridique OHADA, centré sur le droit des affaires, doit nécessairement s'articuler avec les droits fondamentaux garantis par les Constitutions nationales. Une réflexion sur les points de contact et les tensions."
+    },
+    {
+      "titre": "Le constitutionnalisme économique dans les États d'Afrique centrale",
+      "date": "Août 2023",
+      "extrait": "La constitutionnalisation des principes économiques – liberté du commerce, protection de la propriété, régulation des marchés – est un phénomène croissant dans les Constitutions africaines. Analyse des modèles en présence."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "meta": { "title": "Droit de la propriété intellectuelle – Blog SID" },
+  "hero": {
+    "breadcrumb": "Blog / Catégorie",
+    "title": "Droit de la propriété intellectuelle",
+    "subtitle": "Protection des œuvres, brevets, marques et droits voisins dans l'espace africain et international."
+  },
+  "articles": [
+    {
+      "titre": "La protection des œuvres littéraires et artistiques dans l'espace OHADA",
+      "date": "Août 2024",
+      "extrait": "Si l'OHADA ne couvre pas directement le droit de la propriété intellectuelle, ses Actes uniformes interagissent avec la protection des créations intellectuelles. Cet article explore ces interactions et les lacunes du droit africain des affaires dans ce domaine."
+    },
+    {
+      "titre": "Brevets et transfert de technologie en Afrique : enjeux et perspectives",
+      "date": "Avril 2024",
+      "extrait": "Le régime africain des brevets, notamment via l'ARIPO et l'OAPI, conditionne les dynamiques de transfert de technologie vers le continent. Une analyse des obstacles et des opportunités pour l'innovation africaine."
+    },
+    {
+      "titre": "La protection des marques dans les pays membres de l'OAPI",
+      "date": "Janvier 2024",
+      "extrait": "L'Organisation Africaine de la Propriété Intellectuelle (OAPI) offre un cadre régional de protection des marques. Cet article examine son efficacité pratique et les défis de l'harmonisation avec les standards internationaux."
+    }
+  ]
+}

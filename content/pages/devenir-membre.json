@@ -1,0 +1,29 @@
+{
+  "meta": { "title": "Devenir membre – Société Internationale de Droit" },
+  "hero": {
+    "title": "Devenir membre",
+    "subtitle": "Rejoignez notre réseau de professionnels et passionnés du droit."
+  },
+  "benefits": {
+    "title": "Les avantages membres",
+    "items": [
+      { "icon": "📚", "label": "Accès aux publications", "desc": "Accédez à la bibliothèque juridique de la SID et aux publications exclusives." },
+      { "icon": "🏆", "label": "Participation aux concours", "desc": "Participez et soumettez vos travaux au Prix du Meilleur Écrit OHADA." },
+      { "icon": "🌍", "label": "Réseau international", "desc": "Intégrez un réseau de juristes francophones à travers l'Afrique et l'Europe." },
+      { "icon": "🎓", "label": "Formations & Webinaires", "desc": "Bénéficiez d'accès prioritaires aux formations et séminaires organisés par la SID." }
+    ]
+  },
+  "form": {
+    "title": "Formulaire d'adhésion",
+    "fields": [
+      { "name": "nom", "label": "Nom et prénom", "type": "text", "required": true },
+      { "name": "email", "label": "Adresse email", "type": "email", "required": true },
+      { "name": "profession", "label": "Profession / Spécialité juridique", "type": "text", "required": true },
+      { "name": "pays", "label": "Pays de résidence", "type": "text", "required": true },
+      { "name": "motivation", "label": "Motivation (optionnel)", "type": "textarea", "required": false }
+    ],
+    "submit_label": "Soumettre ma demande",
+    "success_title": "Demande envoyée !",
+    "success_message": "Nous traiterons votre demande d'adhésion sous 5 jours ouvrés."
+  }
+}

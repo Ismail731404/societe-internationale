@@ -1,0 +1,27 @@
+{
+  "meta": { "title": "Notre équipe – Société Internationale de Droit" },
+  "hero": {
+    "title": "Notre équipe",
+    "subtitle": "Des professionnels passionnés du droit, engagés pour la promotion de la justice dans l'espace francophone."
+  },
+  "bureau": {
+    "badge": "Les membres",
+    "title": "Bureau de la SID",
+    "membres": [
+      { "nom": "Président(e)", "role": "Présidence", "desc": "Responsable de la direction générale et de la représentation de la Société Internationale de Droit." },
+      { "nom": "Secrétaire Général(e)", "role": "Secrétariat Général", "desc": "Coordination des activités administratives et organisationnelles de la SID." },
+      { "nom": "Trésorier(ère)", "role": "Trésorerie", "desc": "Gestion des ressources financières et suivi des opérations comptables de l'association." },
+      { "nom": "Responsable Communication", "role": "Communication & Médias", "desc": "Pilotage de la communication externe, des réseaux sociaux et des relations presse." },
+      { "nom": "Responsable Académique", "role": "Affaires Académiques", "desc": "Coordination des compétitions académiques, dont le Prix du Meilleur Écrit OHADA (PME-OHADA)." },
+      { "nom": "Responsable Partenariats", "role": "Partenariats & Relations", "desc": "Développement et suivi des partenariats institutionnels et associatifs de la SID." }
+    ]
+  },
+  "cta": {
+    "title": "Rejoignez notre équipe",
+    "subtitle": "Vous souhaitez contribuer à la mission de la SID ? Devenez membre ou bénévole.",
+    "buttons": [
+      { "label": "Devenir membre", "href": "/devenir-membre", "style": "primary" },
+      { "label": "Nous contacter", "href": "/contact", "style": "outline" }
+    ]
+  }
+}

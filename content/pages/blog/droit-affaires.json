@@ -1,0 +1,22 @@
+{
+  "meta": { "title": "Droit des affaires – Blog SID" },
+  "hero": {
+    "breadcrumb": "Blog / Catégorie",
+    "title": "Droit des affaires",
+    "subtitle": "Droit commercial, droit OHADA et vie des entreprises dans l'espace africain francophone."
+  },
+  "articles": [
+    {
+      "titre": "L'harmonisation du droit des sûretés dans l'espace OHADA",
+      "date": "Février 2024",
+      "extrait": "L'Acte uniforme portant organisation des sûretés constitue l'un des piliers du droit OHADA des affaires. Cet article examine les avancées et les défis pratiques liés à son application dans les États membres.",
+      "href": "#"
+    },
+    {
+      "titre": "Le statut de l'entreprenant dans l'OHADA : bilan et perspectives",
+      "date": "Octobre 2023",
+      "extrait": "Introduit en 2010, le statut de l'entreprenant visait à formaliser le secteur informel. Dix ans après, quel bilan peut-on dresser de cette innovation majeure du droit OHADA des affaires ?",
+      "href": "#"
+    }
+  ]
+}

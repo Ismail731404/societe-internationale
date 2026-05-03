@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "title": "Accueil – Société Internationale de Droit"
+  },
+  "hero": {
+    "badge": "Prix du Meilleur Ecrit OHADA 2023",
+    "title": "7ème édition du Prix du Meilleur Ecrit OHADA (PME-OHADA)",
+    "subtitle": "Une société de droit pour la paix et le bien être. Le droit au cœur du droit.",
+    "cta_primary": { "label": "Nous Contacter", "href": "/contact" },
+    "cta_secondary": { "label": "En savoir plus", "href": "/a-propos" }
+  },
+  "about": {
+    "badge": "À propos",
+    "title": "Société Internationale de Droit",
+    "text": "Pour atteindre ses objectifs associatifs d'intérêt juridique, la société de droit SID s'est choisie pour devise « Liberté – Egalité – Légalité » et promeut dans le cadre de son fonctionnement interne les valeurs : humilité, respect, honnêteté, intégrité, fiabilité.",
+    "cta": { "label": "Voir Plus →", "href": "/qui-sommes-nous" }
+  },
+  "stats": [
+    { "value": "0%", "label": "Projets Achevés" },
+    { "value": "0", "label": "Partenaires de Confiance" },
+    { "value": "0+", "label": "Membres" },
+    { "value": "0%", "label": "Projets en Cours" }
+  ],
+  "ohada_banner": {
+    "badge": "Actualité",
+    "title": "Trentenaire de l'OHADA à l'Université catholique de Lyon",
+    "cta": { "label": "Pour Plus D'informations", "href": "/evenements" }
+  },
+  "partners": {
+    "badge": "Découvrez",
+    "title": "Nos partenaires"
+  },
+  "contact_cta": {
+    "badge": "Contactez-nous",
+    "title": "Nous serions heureux d'avoir de vos nouvelles.",
+    "subtitle": "Appelez nous sur (+237 6 93 27 53 40) ou remplissez le formulaire ci-dessous.",
+    "cta": { "label": "Nous contacter", "href": "/contact" }
+  },
+  "blog_section": {
+    "badge": "Dernières publications",
+    "title": "De notre blog"
+  }
+}

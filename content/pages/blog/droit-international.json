@@ -1,0 +1,25 @@
+{
+  "meta": { "title": "Droit International public – Blog SID" },
+  "hero": {
+    "breadcrumb": "Blog / Catégorie",
+    "title": "Droit International public",
+    "subtitle": "Relations entre États, organisations internationales et droit international en contexte africain."
+  },
+  "articles": [
+    {
+      "titre": "L'OHADA et le droit international : articulations et convergences",
+      "date": "Juillet 2024",
+      "extrait": "L'organisation OHADA s'inscrit dans un contexte de droit international complexe, entre traités régionaux, droit communautaire et obligations internationales des États membres. Analyse des relations entre ces ordres juridiques."
+    },
+    {
+      "titre": "La CCJA et l'arbitrage international : bilan et perspectives",
+      "date": "Mars 2024",
+      "extrait": "La Cour Commune de Justice et d'Arbitrage (CCJA) de l'OHADA est devenue un acteur majeur de l'arbitrage commercial international en Afrique. Cet article dresse un bilan de son activité et examine les défis à venir."
+    },
+    {
+      "titre": "Immunités d'État et exécution des sentences arbitrales en Afrique",
+      "date": "Novembre 2023",
+      "extrait": "L'exécution des sentences arbitrales contre des États africains se heurte souvent au principe d'immunité d'exécution. Une analyse des solutions jurisprudentielles développées par les juridictions africaines et internationales."
+    }
+  ]
+}

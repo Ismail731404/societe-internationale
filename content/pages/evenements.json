@@ -1,0 +1,51 @@
+{
+  "meta": { "title": "Nos événements – Société Internationale de Droit" },
+  "hero": {
+    "badge": "Actualités",
+    "title": "Nos événements",
+    "subtitle": "Conférences, cérémonies et rencontres organisées ou soutenues par la Société Internationale de Droit."
+  },
+  "section": {
+    "badge": "Calendrier",
+    "title": "Tous les événements"
+  },
+  "evenements": [
+    {
+      "titre": "Trentenaire de l'OHADA à l'Université catholique de Lyon",
+      "date": "2023",
+      "lieu": "Université catholique de Lyon, France",
+      "statut": "Passé",
+      "desc": "La SID a participé aux célébrations du trentième anniversaire de l'Organisation pour l'Harmonisation en Afrique du Droit des Affaires (OHADA) organisées à l'Université catholique de Lyon. Cet événement a rassemblé des experts juridiques, universitaires et praticiens du droit des affaires africain.",
+      "href": "#"
+    },
+    {
+      "titre": "7e édition – Cérémonie de remise des prix PME-OHADA (Douala)",
+      "date": "Février 2025",
+      "lieu": "Douala, Cameroun",
+      "statut": "Passé",
+      "desc": "La seconde cérémonie de remise des prix de la 7ème édition du Prix du Meilleur Écrit OHADA s'est tenue à Douala. La lauréate camerounaise a reçu sa récompense lors d'un événement célébrant l'excellence juridique africaine.",
+      "href": "/competitions"
+    },
+    {
+      "titre": "Cérémonie de remise des prix PME-OHADA (Cotonou)",
+      "date": "Décembre 2025",
+      "lieu": "Cotonou, Bénin",
+      "statut": "Passé",
+      "desc": "Cérémonie de remise des récompenses aux lauréats des 6e et 7e éditions du prix du meilleur écrit OHADA à Cotonou, réunissant la communauté juridique internationale.",
+      "href": "/competitions"
+    },
+    {
+      "titre": "8ème édition du Prix du Meilleur Écrit OHADA",
+      "date": "À venir",
+      "lieu": "À confirmer",
+      "statut": "À venir",
+      "desc": "La SID prépare la prochaine édition de sa compétition académique phare, le Prix du Meilleur Écrit OHADA. Restez connectés pour les prochaines annonces.",
+      "href": "/competitions"
+    }
+  ],
+  "cta": {
+    "title": "Ne manquez aucun événement",
+    "subtitle": "Abonnez-vous à nos actualités pour être informé en premier.",
+    "button": { "label": "Nous contacter", "href": "/contact" }
+  }
+}

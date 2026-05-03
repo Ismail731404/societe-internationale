@@ -1,0 +1,22 @@
+{
+  "meta": { "title": "Annonces – Société Internationale de Droit" },
+  "hero": {
+    "badge": "Actualités",
+    "title": "Annonces",
+    "subtitle": "Communications officielles et annonces de la Société Internationale de Droit."
+  },
+  "annonces": [
+    {
+      "id": "pme-7-lancement",
+      "icon": "📢",
+      "type": "Annonce officielle",
+      "titre": "Lancement de la 7ème édition du Prix du Meilleur Écrit OHADA (PME-OHADA)",
+      "texte": "La Société Internationale de Droit est fière d'annoncer le lancement officiel de la 7ème édition du Prix du Meilleur Écrit OHADA. Cette compétition académique récompense les meilleures contributions juridiques relatives au droit des affaires unifié OHADA.",
+      "cta": { "label": "En savoir plus →", "href": "/competitions" }
+    }
+  ],
+  "cta": {
+    "text": "Restez informé des dernières actualités de la SID.",
+    "button": { "label": "S'abonner aux actualités", "href": "/contact" }
+  }
+}

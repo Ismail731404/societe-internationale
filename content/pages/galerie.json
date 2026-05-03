@@ -1,0 +1,31 @@
+{
+  "meta": { "title": "Galerie – Société Internationale de Droit" },
+  "hero": {
+    "title": "Galerie",
+    "subtitle": "Photos des événements et cérémonies de la Société Internationale de Droit."
+  },
+  "albums": [
+    {
+      "titre": "Remise Prix PME OHADA 2022",
+      "annee": "2022",
+      "photos": [
+        { "src": "/images/Affiche-PME-7.jpg", "alt": "Affiche PME-OHADA 7ème édition" },
+        { "src": "/images/WhatsApp-Image-2023-03-07-at-16.19.52.jpeg", "alt": "Cérémonie de remise des prix 2022" },
+        { "src": "/images/WhatsApp-Image-2023-03-07-at-16.30.09.jpeg", "alt": "Lauréats PME-OHADA 2022" }
+      ]
+    },
+    {
+      "titre": "Remise Prix PME OHADA 2021",
+      "annee": "2021",
+      "photos": [
+        { "src": "/images/IMG_20231123_160815-scaled.jpg", "alt": "Cérémonie de remise des prix 2021" },
+        { "src": "/images/Societe-Internationale-de-Droit-SID2-01.png", "alt": "Société Internationale de Droit" }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Nos événements à venir",
+    "subtitle": "Participez aux prochains événements de la SID et faites partie de notre communauté.",
+    "button": { "label": "Voir les événements", "href": "/evenements" }
+  }
+}

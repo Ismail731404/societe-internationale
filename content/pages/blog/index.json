@@ -1,0 +1,24 @@
+{
+  "meta": { "title": "Blog – Société Internationale de Droit" },
+  "hero": {
+    "title": "Blog juridique",
+    "subtitle": "Analyses, commentaires et réflexions sur les grandes questions du droit par les membres de la SID."
+  },
+  "categories": {
+    "badge": "Thématiques",
+    "title": "Catégories",
+    "items": [
+      { "label": "Sociologie du droit", "href": "/blog/sociologie", "desc": "Analyse des rapports entre le droit et la société." },
+      { "label": "Droit administratif", "href": "/blog/droit-administratif", "desc": "Organisation et fonctionnement des institutions publiques." },
+      { "label": "Philosophie du droit", "href": "/blog/philosophie", "desc": "Fondements théoriques et éthiques du droit." },
+      { "label": "Droit des affaires", "href": "/blog/droit-affaires", "desc": "Droit commercial, OHADA et vie des entreprises en Afrique." },
+      { "label": "Droit constitutionnel", "href": "/blog/droit-constitutionnel", "desc": "Organisation du pouvoir et droits fondamentaux." },
+      { "label": "Droit International public", "href": "/blog/droit-international", "desc": "Relations entre États et organisations internationales." },
+      { "label": "Droit de la propriété intellectuelle", "href": "/blog/propriete-intellectuelle", "desc": "Protection des œuvres, brevets, marques et droits voisins." }
+    ]
+  },
+  "recent": {
+    "badge": "Récents",
+    "title": "Derniers articles"
+  }
+}

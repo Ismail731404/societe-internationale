@@ -1,0 +1,30 @@
+{
+  "meta": { "title": "Qui sommes-nous – Société Internationale de Droit" },
+  "hero": {
+    "title": "Qui sommes-nous ?",
+    "subtitle": "Découvrez l'histoire et la vision de la Société Internationale de Droit."
+  },
+  "identity": {
+    "badge": "Notre identité",
+    "title": "La Société Internationale de Droit (SID)",
+    "paragraphs": [
+      "La Société Internationale de Droit (SID) est une association à but non lucratif dont la devise est « Liberté – Egalité – Légalité ». Elle œuvre pour la promotion du droit, de la justice et du développement juridique dans l'espace francophone, avec un accent particulier sur le droit des affaires africain (OHADA).",
+      "Fondée par des professionnels et praticiens du droit, la SID intervient notamment dans l'organisation de compétitions académiques, la publication d'écrits juridiques et la mise en réseau des acteurs du monde juridique à travers l'Afrique et la diaspora.",
+      "La SID est implantée à Yaoundé, au Cameroun, et entretient des partenariats avec de nombreuses institutions juridiques africaines et internationales, notamment dans le cadre du droit OHADA."
+    ]
+  },
+  "devise": {
+    "title": "Notre devise",
+    "text": "« Liberté – Egalité – Légalité »",
+    "subtitle": "Le droit au cœur du droit."
+  },
+  "domains": {
+    "title": "Nos domaines d'action",
+    "items": [
+      { "titre": "Droit des Affaires OHADA", "desc": "Promotion et vulgarisation du droit des affaires unifié dans l'espace OHADA à travers des concours et publications." },
+      { "titre": "Compétitions Académiques", "desc": "Organisation du Prix du Meilleur Écrit OHADA (PME-OHADA) récompensant les meilleures contributions juridiques." },
+      { "titre": "Réseau Juridique", "desc": "Mise en réseau des professionnels, praticiens et chercheurs du droit à travers l'Afrique francophone et la diaspora." },
+      { "titre": "Publications Juridiques", "desc": "Diffusion de travaux et publications de qualité sur des thématiques juridiques d'actualité." }
+    ]
+  }
+}

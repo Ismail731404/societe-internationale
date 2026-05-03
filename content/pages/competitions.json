@@ -1,0 +1,43 @@
+{
+  "meta": { "title": "Nos compétitions – Société Internationale de Droit" },
+  "hero": {
+    "badge": "Actualités",
+    "title": "Nos compétitions",
+    "subtitle": "Compétitions académiques de la SID pour promouvoir l'excellence juridique dans l'espace OHADA."
+  },
+  "pme_ohada": {
+    "badge": "Compétition principale",
+    "title": "Prix du Meilleur Écrit OHADA (PME-OHADA)",
+    "paragraphs": [
+      "Le Prix du Meilleur Écrit OHADA (PME-OHADA) est la compétition académique phare de la Société Internationale de Droit. Il récompense les meilleures contributions écrites relatives au droit des affaires unifié de l'OHADA (Organisation pour l'Harmonisation en Afrique du Droit des Affaires).",
+      "Ouvert aux étudiants, chercheurs et praticiens du droit, ce concours encourage la production intellectuelle juridique de qualité et contribue au rayonnement du droit OHADA dans l'espace francophone et international."
+    ],
+    "affiche": "/images/Affiche-PME-7.jpg",
+    "affiche_alt": "7ème édition PME-OHADA",
+    "cta": { "label": "Participer au prochain concours", "href": "/contact" }
+  },
+  "criteres": {
+    "title": "Critères d'évaluation",
+    "items": [
+      { "titre": "Originalité", "desc": "Apport nouveau et personnel à la connaissance du droit OHADA." },
+      { "titre": "Rigueur juridique", "desc": "Maîtrise des sources et de la méthodologie juridique." },
+      { "titre": "Clarté", "desc": "Expression claire, précise et bien structurée des idées." },
+      { "titre": "Pertinence", "desc": "Adéquation du sujet avec les enjeux actuels du droit des affaires africain." }
+    ]
+  },
+  "editions": {
+    "title": "Éditions précédentes",
+    "items": [
+      { "num": "7e", "annee": "2024–2025", "statut": "Terminée", "laureats": "Lauréate camerounaise – Cérémonie à Douala (Fév. 2025)" },
+      { "num": "6e", "annee": "2023–2024", "statut": "Terminée", "laureats": "Lauréat sénégalais – Cérémonie à Cotonou" },
+      { "num": "5e", "annee": "2022–2023", "statut": "Terminée", "laureats": "Cérémonie à Yaoundé" },
+      { "num": "4e", "annee": "2021–2022", "statut": "Terminée", "laureats": "Cérémonie à Yaoundé – Galerie 2022" },
+      { "num": "3e", "annee": "2020–2021", "statut": "Terminée", "laureats": "Galerie 2021" }
+    ]
+  },
+  "cta": {
+    "title": "Prochaine édition",
+    "subtitle": "Vous souhaitez participer ou soutenir le PME-OHADA ? Contactez-nous pour plus d'informations.",
+    "button": { "label": "Nous contacter", "href": "/contact" }
+  }
+}

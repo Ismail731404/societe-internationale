@@ -1,0 +1,25 @@
+{
+  "meta": { "title": "Droit administratif – Blog SID" },
+  "hero": {
+    "breadcrumb": "Blog / Catégorie",
+    "title": "Droit administratif",
+    "subtitle": "Organisation et fonctionnement des institutions publiques, contrôle de l'administration et droit des agents publics."
+  },
+  "articles": [
+    {
+      "titre": "La réforme de la fonction publique camerounaise : enjeux juridiques",
+      "date": "Avril 2024",
+      "extrait": "La modernisation de la fonction publique camerounaise soulève de nombreuses questions de droit administratif, notamment autour du statut des agents publics et des garanties procédurales. Analyse des réformes récentes."
+    },
+    {
+      "titre": "Le contrôle de légalité des actes administratifs dans les États de l'OHADA",
+      "date": "Janvier 2024",
+      "extrait": "Dans les États membres de l'OHADA, le contrôle de légalité des actes administratifs varie selon les traditions juridiques héritées et les réformes constitutionnelles récentes. Une étude comparative."
+    },
+    {
+      "titre": "Marchés publics et lutte contre la corruption en Afrique centrale",
+      "date": "Septembre 2023",
+      "extrait": "La passation des marchés publics constitue un terrain fertile pour les pratiques corruptives. Cet article examine les mécanismes juridiques de prévention et de répression dans les États d'Afrique centrale."
+    }
+  ]
+}

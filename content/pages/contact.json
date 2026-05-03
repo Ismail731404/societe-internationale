@@ -1,0 +1,26 @@
+{
+  "meta": { "title": "Contact – Société Internationale de Droit" },
+  "hero": {
+    "title": "Nous contacter",
+    "subtitle": "Nous serions heureux d'avoir de vos nouvelles."
+  },
+  "info": {
+    "title": "Informations de contact",
+    "items": [
+      { "icon": "📍", "label": "Adresse", "value": "Yaoundé, Département du Mfoundi,\nRégion du Centre au Cameroun" },
+      { "icon": "📞", "label": "Téléphone", "value": "+237 6 93 27 53 40\n+33 7 52329636" }
+    ]
+  },
+  "form": {
+    "title": "Envoyez-nous un message",
+    "fields": [
+      { "name": "nom", "label": "Votre nom", "type": "text", "required": true },
+      { "name": "email", "label": "Votre email", "type": "email", "required": true },
+      { "name": "sujet", "label": "Sujet", "type": "text", "required": false },
+      { "name": "message", "label": "Votre message", "type": "textarea", "required": true }
+    ],
+    "submit_label": "Envoyer le message",
+    "success_title": "Message envoyé !",
+    "success_message": "Nous vous répondrons dans les meilleurs délais."
+  }
+}

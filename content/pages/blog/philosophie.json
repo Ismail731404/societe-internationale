@@ -1,0 +1,25 @@
+{
+  "meta": { "title": "Philosophie du droit – Blog SID" },
+  "hero": {
+    "breadcrumb": "Blog / Catégorie",
+    "title": "Philosophie du droit",
+    "subtitle": "Fondements théoriques et éthiques du droit, justice et légitimité des normes juridiques."
+  },
+  "articles": [
+    {
+      "titre": "Justice et équité dans la théorie du droit OHADA",
+      "date": "Juin 2024",
+      "extrait": "Le projet d'harmonisation juridique de l'OHADA repose-t-il sur une conception cohérente de la justice ? Cet article interroge les fondements philosophiques du droit uniforme africain des affaires et ses présupposés éthiques."
+    },
+    {
+      "titre": "Positivisme juridique et pluralisme normatif en Afrique",
+      "date": "Février 2024",
+      "extrait": "Le positivisme juridique, hégémonique dans les systèmes issus de la tradition civiliste, se heurte au pluralisme normatif réel des sociétés africaines. Une réflexion sur les fondements théoriques du droit en contexte africain."
+    },
+    {
+      "titre": "La légitimité du droit : entre légalité formelle et justice matérielle",
+      "date": "Octobre 2023",
+      "extrait": "La légitimité d'un système juridique ne saurait se réduire à sa seule légalité formelle. Cet article explore les conditions de la légitimité du droit à la lumière des théories contemporaines de la justice."
+    }
+  ]
+}

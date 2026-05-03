@@ -1,0 +1,25 @@
+{
+  "meta": { "title": "Sociologie du droit – Blog SID" },
+  "hero": {
+    "breadcrumb": "Blog / Catégorie",
+    "title": "Sociologie du droit",
+    "subtitle": "Analyse des rapports entre le droit et la société dans l'espace francophone et africain."
+  },
+  "articles": [
+    {
+      "titre": "Le droit OHADA comme vecteur d'intégration sociale en Afrique",
+      "date": "Mars 2024",
+      "extrait": "Le droit OHADA dépasse le cadre strictement commercial pour devenir un puissant facteur d'intégration sociale et économique dans l'espace africain francophone. Cet article analyse les dynamiques sociales induites par l'harmonisation juridique."
+    },
+    {
+      "titre": "Rapports entre normes juridiques et pratiques coutumières en Afrique centrale",
+      "date": "Novembre 2023",
+      "extrait": "La coexistence entre les normes juridiques formelles et les pratiques coutumières constitue l'une des problématiques majeures des systèmes juridiques d'Afrique centrale. Une analyse sociologique des tensions et convergences."
+    },
+    {
+      "titre": "Accès à la justice et inégalités sociales dans l'espace OHADA",
+      "date": "Juillet 2023",
+      "extrait": "L'accès à la justice reste l'un des défis majeurs dans les États membres de l'OHADA. Cette étude examine les facteurs socio-économiques qui conditionnent le recours au système judiciaire."
+    }
+  ]
+}

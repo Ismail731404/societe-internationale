@@ -1,0 +1,20 @@
+{
+  "meta": { "title": "Actualités – Société Internationale de Droit" },
+  "hero": {
+    "title": "Actualités",
+    "subtitle": "Annonces, événements et compétitions de la Société Internationale de Droit."
+  },
+  "rubriques": {
+    "badge": "Explorer",
+    "title": "Rubriques",
+    "items": [
+      { "label": "Annonces", "href": "/annonces", "icon": "📢", "desc": "Découvrez les dernières annonces et communications officielles de la SID." },
+      { "label": "Nos événements", "href": "/evenements", "icon": "📅", "desc": "Retrouvez tous les événements passés et à venir organisés ou soutenus par la SID." },
+      { "label": "Nos compétitions", "href": "/competitions", "icon": "🏆", "desc": "Informations sur le Prix du Meilleur Écrit OHADA et nos autres compétitions académiques." }
+    ]
+  },
+  "blog_section": {
+    "badge": "Dernières publications",
+    "title": "De notre blog"
+  }
+}

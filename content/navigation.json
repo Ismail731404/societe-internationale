@@ -1,0 +1,71 @@
+{
+  "topbar": {
+    "location": "Yaoundé, Cameroun",
+    "phones": ["+237 6 93 27 53 40", "+33 7 52329636"]
+  },
+  "menu": [
+    { "label": "Accueil", "href": "/" },
+    {
+      "label": "À propos",
+      "href": "/a-propos",
+      "children": [
+        { "label": "Qui sommes-nous", "href": "/qui-sommes-nous" },
+        { "label": "Soutenir la SID", "href": "/soutenir" },
+        { "label": "Devenir membre", "href": "/devenir-membre" },
+        { "label": "Notre équipe", "href": "/equipe" }
+      ]
+    },
+    {
+      "label": "Actualités",
+      "href": "/actualites",
+      "children": [
+        { "label": "Annonces", "href": "/annonces" },
+        { "label": "Nos événements", "href": "/evenements" },
+        { "label": "Nos compétitions", "href": "/competitions" }
+      ]
+    },
+    {
+      "label": "Blog",
+      "href": "/blog",
+      "children": [
+        { "label": "Sociologie du droit", "href": "/blog/sociologie" },
+        { "label": "Droit administratif", "href": "/blog/droit-administratif" },
+        { "label": "Philosophie du droit", "href": "/blog/philosophie" },
+        { "label": "Droit des affaires", "href": "/blog/droit-affaires" },
+        { "label": "Droit constitutionnel", "href": "/blog/droit-constitutionnel" },
+        { "label": "Droit International public", "href": "/blog/droit-international" },
+        { "label": "Droit de la propriété intellectuelle", "href": "/blog/propriete-intellectuelle" }
+      ]
+    },
+    { "label": "Galerie", "href": "/galerie" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "footer": {
+    "pages": [
+      { "label": "Accueil", "href": "/" },
+      { "label": "Qui sommes-nous", "href": "/qui-sommes-nous" },
+      { "label": "Devenir membre", "href": "/devenir-membre" },
+      { "label": "Soutenir la SID", "href": "/soutenir" },
+      { "label": "Notre équipe", "href": "/equipe" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "actualites": [
+      { "label": "Annonces", "href": "/annonces" },
+      { "label": "Nos événements", "href": "/evenements" },
+      { "label": "Nos compétitions", "href": "/competitions" }
+    ],
+    "blog": [
+      { "label": "Droit des affaires", "href": "/blog/droit-affaires" },
+      { "label": "Droit constitutionnel", "href": "/blog/droit-constitutionnel" },
+      { "label": "Droit administratif", "href": "/blog/droit-administratif" },
+      { "label": "Philosophie du droit", "href": "/blog/philosophie" },
+      { "label": "Droit International public", "href": "/blog/droit-international" },
+      { "label": "Droit de la propriété intellectuelle", "href": "/blog/propriete-intellectuelle" }
+    ],
+    "subscribe": {
+      "title": "Abonnez-vous",
+      "placeholder": "Votre email",
+      "button": "OK"
+    }
+  }
+}
